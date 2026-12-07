@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hannachimouadh.github.io/resume-web/sitemap.xml
+Sitemap: https://mouadh-hannachi.onrender.com/sitemap.xml
